@@ -13,7 +13,7 @@ Database   -> MySQL/MariaDB (database/schema.sql)
 
 Seluruh konten gerakan & bacaan **diambil dari database**, tidak ditulis
 statis di HTML (lihat `includes/functions.php` -> `getAllGerakan()`,
-`getGerakanByUrutan()`), sesuai kebutuhan F-09.
+`getGerakanByUrutan()`).
 
 ## 1. Setup Lokal (XAMPP/Laragon/MAMP)
 
@@ -103,6 +103,4 @@ sholat-app/
 
 Bacaan mencakup 13 langkah: Niat, Takbiratul Ihram, Doa Iftitah, Al-Fatihah,
 Surah pendek (Al-Ikhlas), Ruku', I'tidal, Sujud (2x), Duduk di antara dua
-sujud, Tasyahud Awal, Tasyahud Akhir, dan Salam. Silakan sesuaikan/lengkapi
-teks di `database/schema.sql` sesuai mazhab/referensi yang dipakai dosen
-kalian.
+sujud, Tasyahud Awal, Tasyahud Akhir, dan Salam.
